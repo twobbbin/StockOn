@@ -22,7 +22,7 @@ Smart Inventory & Logistics Management System with Electronic Approval
 
 <br>
 
-[Features](#-key-features) · [Architecture](#-system-architecture) · [API](#-api-specification) · [Tests](#-test--validation) · [Contribution](#-team--contribution) · [Quick Start](#-quick-start)
+[Features](#-key-features) · [Architecture](#-system-architecture) · [Process](#-business-process) · [ERD](#-erd) · [API](#-api-specification) · [Tests](#-test--validation) · [Contribution](#-team--contribution) · [Quick Start](#-quick-start)
 
 ## 📌 Project Overview
 
@@ -34,6 +34,10 @@ STOCK:ON은 중소 유통기업의 발주, 전자결재, 입고, 출고,
 LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 재고 이동 이력 및 감사 로그를 통해 업무 데이터의 정합성과
 추적 가능성을 확보하고자 하였습니다.
+
+<p align="center">
+  <img src="./readme_assets/main-dashboard.png" width="90%" alt="STOCK:ON Dashboard"/>
+</p>
 
 | 항목 | 내용 |
 | :--- | :--- |
