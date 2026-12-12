@@ -245,7 +245,8 @@ API 요청 처리, 업무 로직 및 데이터 접근의 책임을 구분합니�
 <p align="center">
   <img src="./readme_assets/business-process.png" width="100%"/>
 </p>
-
+<br>
+<br>
 ---
 
 ### Purchase & Inbound
@@ -253,7 +254,8 @@ API 요청 처리, 업무 로직 및 데이터 접근의 책임을 구분합니�
 <p align="center">
   <img src="./readme_assets/Purchase_Inbound.png" width="100%"/>
 </p>
-
+<br>
+<br>
 ---
 
 ### Outbound
@@ -261,6 +263,7 @@ API 요청 처리, 업무 로직 및 데이터 접근의 책임을 구분합니�
 <p align="center">
   <img src="./readme_assets/Outbound.png" width="100%"/>
 </p>
+<br>
 
 ### Business Rules
 
