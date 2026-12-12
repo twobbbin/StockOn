@@ -189,11 +189,9 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 
 ## 🏗️ System Architecture
 
-<!--
 <p align="center">
   <img src="./readme_assets/system-architecture.png" width="100%"/>
 </p>
--->
 
 | Layer | Description |
 | :--- | :--- |
