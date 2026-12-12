@@ -94,10 +94,7 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 거래처와 공급 품목 간 매핑 관리
 
 <details>
-<summary>
-  <img src="https://img.shields.io/badge/%E2%96%B6_VIEW_DEMO-16324F?style=flat-square" alt="View Demo"/>
-  <b> 클릭하여 시연 화면 펼치기</b>
-</summary>
+<summary><b>🎬 시연 영상 보기 (Click to expand)</b></summary>
 
 <p align="center">
   <img src="./readme_assets/02-item-management.gif" width="100%" alt="STOCK:ON 기능 시연"/>
@@ -115,10 +112,7 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 발주 요청 취소
 
 <details>
-<summary>
-  <img src="https://img.shields.io/badge/%E2%96%B6_VIEW_DEMO-16324F?style=flat-square" alt="View Demo"/>
-  <b> 클릭하여 시연 화면 펼치기</b>
-</summary>
+<summary><b>🎬 시연 영상 보기 (Click to expand)</b></summary>
 
 <p align="center">
   <img src="./readme_assets/03-purchase.gif" width="100%" alt="STOCK:ON 기능 시연"/>
@@ -136,10 +130,7 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 비상대결 사유 및 결재 처리 이력 관리
 
 <details>
-<summary>
-  <img src="https://img.shields.io/badge/%E2%96%B6_VIEW_DEMO-16324F?style=flat-square" alt="View Demo"/>
-  <b> 클릭하여 시연 화면 펼치기</b>
-</summary>
+<summary><b>🎬 시연 영상 보기 (Click to expand)</b></summary>
 
 <p align="center">
   <img src="./readme_assets/04-approval.gif" width="100%" alt="STOCK:ON 기능 시연"/>
@@ -157,10 +148,7 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 입고 및 재고 이동 이력 저장
 
 <details>
-<summary>
-  <img src="https://img.shields.io/badge/%E2%96%B6_VIEW_DEMO-16324F?style=flat-square" alt="View Demo"/>
-  <b> 클릭하여 시연 화면 펼치기</b>
-</summary>
+<summary><b>🎬 시연 영상 보기 (Click to expand)</b></summary>
 
 <p align="center">
   <img src="./readme_assets/05-inbound.gif" width="100%" alt="STOCK:ON 기능 시연"/>
@@ -179,10 +167,7 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - LOT별 차감 상세 및 출고 이력 저장
 
 <details>
-<summary>
-  <img src="https://img.shields.io/badge/%E2%96%B6_VIEW_DEMO-16324F?style=flat-square" alt="View Demo"/>
-  <b> 클릭하여 시연 화면 펼치기</b>
-</summary>
+<summary><b>🎬 시연 영상 보기 (Click to expand)</b></summary>
 
 <p align="center">
   <img src="./readme_assets/06-outbound.gif" width="100%" alt="STOCK:ON 기능 시연"/>
@@ -200,10 +185,7 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 입고·출고·실사에 따른 재고 이동 이력 관리
 
 <details>
-<summary>
-  <img src="https://img.shields.io/badge/%E2%96%B6_VIEW_DEMO-16324F?style=flat-square" alt="View Demo"/>
-  <b> 클릭하여 시연 화면 펼치기</b>
-</summary>
+<summary><b>🎬 시연 영상 보기 (Click to expand)</b></summary>
 
 <p align="center">
   <img src="./readme_assets/07-inventory.gif" width="100%" alt="STOCK:ON 기능 시연"/>
@@ -231,10 +213,7 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 감사 로그 필터링 및 페이지네이션
 
 <details>
-<summary>
-  <img src="https://img.shields.io/badge/%E2%96%B6_VIEW_DEMO-16324F?style=flat-square" alt="View Demo"/>
-  <b> 클릭하여 시연 화면 펼치기</b>
-</summary>
+<summary><b>🎬 시연 영상 보기 (Click to expand)</b></summary>
 
 <p align="center">
   <img src="./readme_assets/08-system-admin.gif" width="100%" alt="STOCK:ON 기능 시연"/>
