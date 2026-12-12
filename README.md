@@ -79,26 +79,22 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 발주·입고·출고 업무 현황 확인
 - 안전재고 및 재고 관리 지표 시각화
 
-<!--
 <p align="center">
-  <img src="./readme_assets/main-dashboard.png" width="100%"/>
+  <img src="./readme_assets/main-dashboard.gif" width="100%"/>
 </p>
--->
 
 <br>
 
 ### 02. Item & Supplier Management
 
 - 품목 등록, 조회, 수정 및 활성 상태 관리
-- 품목별 담당 부서, 단가 및 안전재고 관리
-- 거래처 정보 및 공급 품목 관리
-- 거래처와 품목 간 매핑 관리
+- 품목별 담당 부서, 등록 단가 및 유통기한 관리 여부 설정
+- 거래처 등록, 조회 및 정보 수정
+- 거래처와 공급 품목 간 매핑 관리
 
-<!--
 <p align="center">
-  <img src="./readme_assets/item-management.gif" width="85%"/>
+  <img src="./readme_assets/02-item-management.gif" width="100%"/>
 </p>
--->
 
 <br>
 
@@ -109,11 +105,9 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 발주 요청 상태 및 처리 이력 조회
 - 발주 요청 취소
 
-<!--
 <p align="center">
-  <img src="./readme_assets/purchase.gif" width="85%"/>
+  <img src="./readme_assets/03-purchase.gif" width="100%"/>
 </p>
--->
 
 <br>
 
@@ -121,14 +115,12 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 
 - 사용자 역할 및 소속 부서 기반 결재
 - 발주·출고 요청 승인 및 반려
-- 비상대결 관리
-- 결재 처리 이력 관리
+- 총괄책임자 기반 비상대결 처리
+- 비상대결 사유 및 결재 처리 이력 관리
 
-<!--
 <p align="center">
-  <img src="./readme_assets/approval.gif" width="85%"/>
+  <img src="./readme_assets/04-approval.gif" width="100%"/>
 </p>
--->
 
 <br>
 
@@ -136,14 +128,12 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 
 - 승인된 발주 요청 기반 입고 처리
 - 발주 수량과 입고 수량의 일치 여부 검증
-- LOT 단위 재고 생성 및 수량 증가
+- LOT 번호 자동 발급 및 재고 수량 증가
 - 입고 및 재고 이동 이력 저장
 
-<!--
 <p align="center">
-  <img src="./readme_assets/inbound.gif" width="85%"/>
+  <img src="./readme_assets/05-inbound.gif" width="100%"/>
 </p>
--->
 
 <br>
 
@@ -155,56 +145,45 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 유통기한 및 재고 수량 검증
 - LOT별 차감 상세 및 출고 이력 저장
 
-<!--
 <p align="center">
-  <img src="./readme_assets/outbound.gif" width="85%"/>
+  <img src="./readme_assets/06-outbound.gif" width="100%"/>
 </p>
--->
 
 <br>
 
 ### 07. Inventory Management
 
 - 품목별·LOT별 재고 현황 조회
-- 안전재고 설정 및 재고 상태 확인
+- 재고 LOT 화면을 통한 품목별 안전재고 설정
 - LOT 단위 재고 실사 및 수량 조정
 - 입고·출고·실사에 따른 재고 이동 이력 관리
 
-<!--
 <p align="center">
-  <img src="./readme_assets/inventory.gif" width="85%"/>
+  <img src="./readme_assets/07-inventory.gif" width="100%"/>
 </p>
--->
 
 <br>
 
-### 08. System Administration
+### 08. System Administration & Audit Log
 
-- 사원 등록, 조회 및 수정
+**System Administration**
+
+- 사원 등록, 조회 및 정보 수정
+- 사번 및 로그인 ID 자동 발급
 - 계정 활성화·비활성화 및 비밀번호 초기화
 - 부서 정보 및 상태 관리
 - 역할 기반 접근 권한 관리
 
-<!--
-<p align="center">
-  <img src="./readme_assets/system-admin.gif" width="85%"/>
-</p>
--->
-
-<br>
-
-### 09. Audit Log
+**Audit Log**
 
 - 로그인 성공 및 실패 이력 기록
 - 사원·부서 정보 변경 이력 관리
 - Before/After JSON 기반 변경 데이터 추적
 - 감사 로그 필터링 및 페이지네이션
 
-<!--
 <p align="center">
-  <img src="./readme_assets/audit-log.gif" width="85%"/>
+  <img src="./readme_assets/08-system-admin.gif" width="100%"/>
 </p>
--->
 
 <br>
 
@@ -241,26 +220,17 @@ API 요청 처리, 업무 로직 및 데이터 접근의 책임을 구분합니�
 
 ### Purchase & Inbound
 
-```mermaid
-flowchart LR
-    A[발주 기안] --> B[전자결재]
-    B -->|승인| C[입고 및 검수]
-    B -->|반려| D[발주 반려]
-    C --> E[LOT 재고 반영]
-    E --> F[입고 이력 저장]
-```
+<p align="center">
+  <img src="./readme_assets/Purchase_Inbound.png" width="100%"/>
+</p>
+
+---
 
 ### Outbound
 
-```mermaid
-flowchart LR
-    A[출고 기안] --> B[전자결재]
-    B -->|승인| C[재고 검증]
-    B -->|반려| D[출고 반려]
-    C --> E[FIFO / FEFO]
-    E --> F[실제 재고 차감]
-    F --> G[출고 이력 저장]
-```
+<p align="center">
+  <img src="./readme_assets/Outbound.png" width="100%"/>
+</p>
 
 ### Business Rules
 
