@@ -22,6 +22,8 @@ Smart Inventory & Logistics Management System with Electronic Approval
 
 <br>
 
+[Features](#-key-features) · [Architecture](#-system-architecture) · [API](#-api-specification) · [Tests](#-test--validation) · [Contribution](#-team--contribution) · [Quick Start](#-quick-start)
+
 ## 📌 Project Overview
 
 STOCK:ON은 중소 유통기업의 발주, 전자결재, 입고, 출고,
@@ -73,6 +75,7 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 
 ## 💻 Key Features
 
+
 ### 01. Dashboard
 
 - 전체 재고 및 주요 업무 현황 조회
@@ -92,9 +95,14 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 거래처 등록, 조회 및 정보 수정
 - 거래처와 공급 품목 간 매핑 관리
 
+<details>
+<summary>시연 화면 보기</summary>
+
 <p align="center">
-  <img src="./readme_assets/02-item-management.gif" width="100%"/>
+  <img src="./readme_assets/02-item-management.gif" width="100%" alt="STOCK:ON 기능 시연"/>
 </p>
+
+</details>
 
 <br>
 
@@ -105,9 +113,14 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 발주 요청 상태 및 처리 이력 조회
 - 발주 요청 취소
 
+<details>
+<summary>시연 화면 보기</summary>
+
 <p align="center">
-  <img src="./readme_assets/03-purchase.gif" width="100%"/>
+  <img src="./readme_assets/03-purchase.gif" width="100%" alt="STOCK:ON 기능 시연"/>
 </p>
+
+</details>
 
 <br>
 
@@ -118,9 +131,14 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 총괄책임자 기반 비상대결 처리
 - 비상대결 사유 및 결재 처리 이력 관리
 
+<details>
+<summary>시연 화면 보기</summary>
+
 <p align="center">
-  <img src="./readme_assets/04-approval.gif" width="100%"/>
+  <img src="./readme_assets/04-approval.gif" width="100%" alt="STOCK:ON 기능 시연"/>
 </p>
+
+</details>
 
 <br>
 
@@ -131,9 +149,14 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - LOT 번호 자동 발급 및 재고 수량 증가
 - 입고 및 재고 이동 이력 저장
 
+<details>
+<summary>시연 화면 보기</summary>
+
 <p align="center">
-  <img src="./readme_assets/05-inbound.gif" width="100%"/>
+  <img src="./readme_assets/05-inbound.gif" width="100%" alt="STOCK:ON 기능 시연"/>
 </p>
+
+</details>
 
 <br>
 
@@ -145,9 +168,14 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - 유통기한 및 재고 수량 검증
 - LOT별 차감 상세 및 출고 이력 저장
 
+<details>
+<summary>시연 화면 보기</summary>
+
 <p align="center">
-  <img src="./readme_assets/06-outbound.gif" width="100%"/>
+  <img src="./readme_assets/06-outbound.gif" width="100%" alt="STOCK:ON 기능 시연"/>
 </p>
+
+</details>
 
 <br>
 
@@ -158,9 +186,14 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - LOT 단위 재고 실사 및 수량 조정
 - 입고·출고·실사에 따른 재고 이동 이력 관리
 
+<details>
+<summary>시연 화면 보기</summary>
+
 <p align="center">
-  <img src="./readme_assets/07-inventory.gif" width="100%"/>
+  <img src="./readme_assets/07-inventory.gif" width="100%" alt="STOCK:ON 기능 시연"/>
 </p>
+
+</details>
 
 <br>
 
@@ -181,9 +214,14 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 - Before/After JSON 기반 변경 데이터 추적
 - 감사 로그 필터링 및 페이지네이션
 
+<details>
+<summary>시연 화면 보기</summary>
+
 <p align="center">
-  <img src="./readme_assets/08-system-admin.gif" width="100%"/>
+  <img src="./readme_assets/08-system-admin.gif" width="100%" alt="STOCK:ON 기능 시연"/>
 </p>
+
+</details>
 
 <br>
 
@@ -375,54 +413,58 @@ MySQL 기반 관계형 데이터베이스를 사용하며,
 
 주요 업무 도메인별 REST API입니다.
 
+`Access Role`은 Spring Security 및 Controller의 접근 조건을 나타냅니다.
+`Authenticated`는 인증이 필요한 API이며, 실제 업무 처리 시 Service의 부서·역할·문서 상태 검증이 추가로 적용될 수 있습니다.
+역할명은 `ROLE_` 접두사를 생략하여 표기합니다.
+
 ### Authentication & System Administration
 
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| POST | `/api/auth/login` | 로그인 및 JWT 발급 |
-| GET | `/api/auth/me` | 현재 사용자 정보 조회 |
-| GET | `/api/users` | 사원 목록 조회 |
-| POST | `/api/users` | 사원 등록 |
-| PUT | `/api/users/{userId}` | 사원 정보 수정 |
-| PATCH | `/api/users/{userId}/status` | 계정 상태 변경 |
-| PATCH | `/api/users/{userId}/password` | 비밀번호 초기화 |
-| GET | `/api/departments` | 부서 목록 조회 |
-| PUT | `/api/departments/{departmentId}` | 부서 정보 수정 |
-| PATCH | `/api/departments/{departmentId}/status` | 부서 상태 변경 |
-| GET | `/api/audit-logs` | 감사 로그 목록 조회 |
-| GET | `/api/audit-logs/{logId}` | 감사 로그 상세 조회 |
+| Method | Endpoint | Description | Access Role |
+| :--- | :--- | :--- | :--- |
+| POST | `/api/auth/login` | 로그인 및 JWT 발급 | Public |
+| GET | `/api/auth/me` | 현재 사용자 정보 조회 | Authenticated |
+| GET | `/api/users` | 사원 목록 조회 | SYS_ADMIN |
+| POST | `/api/users` | 사원 등록 | SYS_ADMIN |
+| PUT | `/api/users/{userId}` | 사원 정보 수정 | SYS_ADMIN |
+| PATCH | `/api/users/{userId}/status` | 계정 상태 변경 | SYS_ADMIN |
+| PATCH | `/api/users/{userId}/password` | 비밀번호 초기화 | SYS_ADMIN |
+| GET | `/api/departments` | 부서 목록 조회 | Authenticated |
+| PUT | `/api/departments/{departmentId}` | 부서 정보 수정 | SYS_ADMIN |
+| PATCH | `/api/departments/{departmentId}/status` | 부서 상태 변경 | SYS_ADMIN |
+| GET | `/api/audit-logs` | 감사 로그 목록 조회 | SYS_ADMIN |
+| GET | `/api/audit-logs/{logId}` | 감사 로그 상세 조회 | SYS_ADMIN |
 
 ### Purchase & Approval
 
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| GET | `/api/items` | 품목 목록 조회 |
-| POST | `/api/items` | 품목 등록 |
-| GET | `/api/suppliers` | 거래처 목록 조회 |
-| POST | `/api/suppliers` | 거래처 등록 |
-| GET | `/api/purchase-orders` | 발주 요청 목록 조회 |
-| POST | `/api/purchase-orders` | 발주 기안 |
-| PATCH | `/api/purchase-orders/{purchaseId}/cancel` | 발주 취소 |
-| POST | `/api/approvals` | 승인·반려 처리 |
-| GET | `/api/approvals/delegations` | 대결 설정 조회 |
-| POST | `/api/approvals/delegations` | 대결 설정 등록 |
+| Method | Endpoint | Description | Access Role |
+| :--- | :--- | :--- | :--- |
+| GET | `/api/items` | 품목 목록 조회 | Authenticated |
+| POST | `/api/items` | 품목 등록 | Authenticated |
+| GET | `/api/suppliers` | 거래처 목록 조회 | Authenticated |
+| POST | `/api/suppliers` | 거래처 등록 | MANAGER |
+| GET | `/api/purchase-orders` | 발주 요청 목록 조회 | Authenticated |
+| POST | `/api/purchase-orders` | 발주 기안 | STAFF, MANAGER |
+| PATCH | `/api/purchase-orders/{purchaseId}/cancel` | 발주 취소 | STAFF, MANAGER |
+| POST | `/api/approvals` | 승인·반려 처리 | MANAGER, DIRECTOR |
+| GET | `/api/approvals/delegations` | 대결 설정 조회 | Authenticated |
+| POST | `/api/approvals/delegations` | 대결 설정 등록 | Authenticated |
 
 ### Inventory & Logistics
 
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| GET | `/api/inbounds/approved-purchases` | 입고 대상 승인 발주 조회 |
-| POST | `/api/inbounds/purchases/{purchaseId}/complete` | 입고 완료 처리 |
-| GET | `/api/outbound` | 출고 요청 목록 조회 |
-| POST | `/api/outbound` | 출고 기안 |
-| PATCH | `/api/outbound/{id}/cancel` | 출고 요청 취소 |
-| GET | `/api/inventory` | 재고 현황 조회 |
-| GET | `/api/inventory/summary` | 재고 요약 조회 |
-| GET | `/api/inventory/movements` | 재고 이동 이력 조회 |
-| PATCH | `/api/inventory/items/{itemId}/safety-stock` | 안전재고 설정 |
-| GET | `/api/stocktakes/lots` | 실사 대상 LOT 조회 |
-| POST | `/api/stocktakes/lots/{lotId}` | 재고 실사 처리 |
-| GET | `/api/dashboard/summary` | 대시보드 현황 조회 |
+| Method | Endpoint | Description | Access Role |
+| :--- | :--- | :--- | :--- |
+| GET | `/api/inbounds/approved-purchases` | 입고 대상 승인 발주 조회 | Authenticated |
+| POST | `/api/inbounds/purchases/{purchaseId}/complete` | 입고 완료 처리 | Authenticated |
+| GET | `/api/outbound` | 출고 요청 목록 조회 | STAFF, MANAGER, DIRECTOR |
+| POST | `/api/outbound` | 출고 기안 | STAFF, MANAGER |
+| PATCH | `/api/outbound/{id}/cancel` | 출고 요청 취소 | STAFF, MANAGER |
+| GET | `/api/inventory` | 재고 현황 조회 | Authenticated |
+| GET | `/api/inventory/summary` | 재고 요약 조회 | Authenticated |
+| GET | `/api/inventory/movements` | 재고 이동 이력 조회 | Authenticated |
+| PATCH | `/api/inventory/items/{itemId}/safety-stock` | 안전재고 설정 | Authenticated |
+| GET | `/api/stocktakes/lots` | 실사 대상 LOT 조회 | Authenticated |
+| POST | `/api/stocktakes/lots/{lotId}` | 재고 실사 처리 | Authenticated |
+| GET | `/api/dashboard/summary` | 대시보드 현황 조회 | Authenticated |
 
 <br>
 
@@ -441,7 +483,7 @@ JUnit 및 Spring Boot 기반 테스트를 통해
 
 </div>
 
-### Test Coverage Areas
+### Test Scenarios
 
 | Category | Test Description |
 | :--- | :--- |
@@ -466,7 +508,7 @@ JUnit 및 Spring Boot 기반 테스트를 통해
 - OutboundRollbackIntegrationTest
 - IdentifierSequenceConcurrencyIntegrationTest
 
-전체 테스트 실행 및 검증을 완료하였습니다.
+개발팀의 최종 로컬 테스트 실행 결과, 전체 테스트가 통과하였습니다.
 
 테스트 선언 수는 최종 소스코드를 기준으로 집계한 수치이며,
 코드 커버리지 비율을 의미하지 않습니다.
