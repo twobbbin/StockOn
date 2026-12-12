@@ -246,6 +246,8 @@ API 요청 처리, 업무 로직 및 데이터 접근의 책임을 구분합니�
   <img src="./readme_assets/business-process.png" width="100%"/>
 </p>
 
+---
+
 ### Purchase & Inbound
 
 <p align="center">
