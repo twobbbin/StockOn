@@ -45,10 +45,6 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 | 담당 역할 | 인증·인가, 사원·부서 관리, 감사 로그, 시스템 통합 |
 | 원본 저장소 | [STOCK-ON](https://github.com/twobbbin/STOCK-ON) |
 
-<p align="center">
-  <img src="./readme_assets/main-dashboard.png" width="100%"/>
-</p>
-
 > 본 저장소는 4인 공동 개발 프로젝트의 최종 소스코드와
 > 커밋 이력을 기반으로 구성한 개인 포트폴리오용 저장소입니다.
 
