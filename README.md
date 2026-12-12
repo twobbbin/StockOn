@@ -45,11 +45,9 @@ LOT 단위 재고 관리, FIFO/FEFO 기반 출고 처리,
 | 담당 역할 | 인증·인가, 사원·부서 관리, 감사 로그, 시스템 통합 |
 | 원본 저장소 | [STOCK-ON](https://github.com/twobbbin/STOCK-ON) |
 
-<!--
 <p align="center">
   <img src="./readme_assets/main-dashboard.png" width="100%"/>
 </p>
--->
 
 > 본 저장소는 4인 공동 개발 프로젝트의 최종 소스코드와
 > 커밋 이력을 기반으로 구성한 개인 포트폴리오용 저장소입니다.
@@ -248,11 +246,9 @@ API 요청 처리, 업무 로직 및 데이터 접근의 책임을 구분합니�
 
 ## 🔄 Business Process
 
-<!--
 <p align="center">
   <img src="./readme_assets/business-process.png" width="100%"/>
 </p>
--->
 
 ### Purchase & Inbound
 
@@ -384,11 +380,9 @@ Spring Security를 통해 사용자 인증과 접근 권한을 관리합니다.
 
 ## 🗄️ ERD
 
-<!--
 <p align="center">
   <img src="./readme_assets/erd.png" width="100%"/>
 </p>
--->
 
 MySQL 기반 관계형 데이터베이스를 사용하며,
 최종 데이터베이스 스키마는 총 18개 테이블로 구성됩니다.
@@ -516,11 +510,9 @@ JUnit 및 Spring Boot 기반 테스트를 통해
 - [Test Source Code](./backend/src/test/java/com/stockon)
 - [Test Database Schema](./database/stockon_test_schema.sql)
 
-<!--
 <p align="center">
   <img src="./readme_assets/test-results.png" width="100%"/>
 </p>
--->
 
 <br>
 
@@ -543,11 +535,9 @@ integration/abcd 브랜치를 통해 전체 시스템을 통합하였습니다.
 통합 이후 기능 검증, 권한 검증, 데이터 정합성 확인 및
 코드 리팩터링을 진행하였습니다.
 
-<!--
 <p align="center">
   <img src="./readme_assets/git-workflow.png" width="100%"/>
 </p>
--->
 
 | Branch | Description |
 | :--- | :--- |
